@@ -5,6 +5,7 @@ Disallow: /css/
 Disallow: /js/
 
 Sitemap: https://soberdrive.ru/sitemap.xml
+Sitemap: https://soberdrive.ru/sitemap-index.xml
 
 # LLMs.txt
 LLMs-Txt: https://soberdrive.ru/llms.txt
