@@ -172,22 +172,8 @@ Email: soberdrive.ru@mail.ru<br>
 — вам исполнилось 18 лет.</p>
 
 <p style="margin-top: 20px;">
-    <a id="continue-btn" href="https://app.soberdrive.ru/" style="display: inline-block; padding: 12px 24px; background-color: #000; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Продолжить</a>
+    <a href="https://app.soberdrive.ru/" style="display: inline-block; padding: 12px 24px; background-color: #000; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Продолжить</a>
 </p>
-
-<script>
-    (function() {
-        var btn = document.getElementById('continue-btn');
-        // Получаем адрес страницы, с которой пришёл пользователь
-        var referrer = document.referrer;
-        
-        // Если referrer есть и это не пустая строка, и это не сама эта страница
-        if (referrer && referrer !== window.location.href) {
-            btn.href = referrer;
-        }
-        // Если referrer пуст (прямой заход), ссылка остаётся на app.soberdrive.ru (fallback)
-    })();
-</script>
 </div>
 </body>
 </html>
