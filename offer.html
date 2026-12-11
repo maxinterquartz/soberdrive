@@ -276,9 +276,14 @@
     </p>
 
     <div class="footer">
-        <p>© 2026 Sober Drive 0°. Все права защищены.</p>
-        <p><a href="https://talk.soberdrive.ru">Форум</a> · <a href="https://soberdrive.ru">Главная</a></p>
-    </div>
+    <p><a href="https://soberdrive.ru">Главная</a> · <a href="https://talk.soberdrive.ru">Форум</a></p>
+    <p>© <span id="current-year">2026</span> Sober Drive 0°</p>
+    <p style="font-size: 0.8em; opacity: 0.8;">Использование материалов разрешено без ограничений.</p>
+</div>
+
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
 
 </div>
 </body>
