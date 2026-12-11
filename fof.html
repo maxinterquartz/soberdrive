@@ -343,8 +343,12 @@
 <div class="footer">
     <p><a href="https://soberdrive.ru">Главная</a> · <a href="https://talk.soberdrive.ru">Форум</a></p>
     <p style="font-size: 0.8em; opacity: 0.8;">Содержание ресурса открыто для любого использования и распространения, за исключением персональных данных пользователей.</p>
-    <p><span id="current-year">2027</span> Sober Drive 0°</p>
+    <p><span id="current-year">2026</span> Sober Drive 0°</p>
 </div>
+
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
 
 </div>
 </body>
